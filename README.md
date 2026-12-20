@@ -360,6 +360,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
 
 <br />
+- [conicfolio](https://github.com/Anagatam/conicfolio) - Stateless remote MCP server (`https://api.conicfolio.com/mcp`) for calibrated 9-decile forecasting (Krama), 16-domain econometrics (Sankhya), and 18-industry mathematical optimization (Parama) with SHA-256 verification receipts
 
 ## 🤝 <a name="ai-services"></a>AI Services
 
